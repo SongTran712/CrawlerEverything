@@ -1,0 +1,6 @@
+dotenv
+requests
+sqlalchemy
+selenium
+unidecode
+pandas
