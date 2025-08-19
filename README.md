@@ -32,5 +32,4 @@ Trong các Cell, dữ liệu sẽ store trong SQLite DB. Để chuyển sang CSV
 
 # 4. Demo:
 
-
-
+https://drive.google.com/drive/u/0/folders/1C9h991wE2nnJxl7ANxXIRsymOw5-5wzE
